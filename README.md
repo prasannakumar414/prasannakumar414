@@ -1,8 +1,7 @@
 Hey all!
-I am an Engineer who builds software 😉
-
-things I mostly work on...
+I am a software engineer at Codecademy, I work primarily on backend systems.
+I am good at
 - Go
 - Microservices
-- Databases
-- Building anything backend
+- Databases - Postgres, ClickHouse
+- Temporal
