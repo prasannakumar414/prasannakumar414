@@ -1,26 +1,18 @@
-# Hey 👋, 
-I’m Prasanna Kumar
+
+# Hey 👋,
+
+## I'm Prasanna Kumar
 
 **Backend Engineer @ Codecademy**
 
 I build scalable backend services, distributed systems, and real-time data pipelines.
 
-## Projects I have built
+## Projects I Have Built
 
 ### [ClickHouse Data Ingestor](https://github.com/clickathon-hope/ingestor)
 
-High-throughput ingestion service designed around:
-
-* Partitioned data processing
-* Fault-tolerant pipeline design
-* Concurrent batch ingestion
-* Scalable distributed architecture
+High-throughput ingestion service designed for concurrent batch ingestion.
 
 ### [Clickathon Solution 2026](https://github.com/clickathon-hope/clickathon-solution-2026)
 
-ClickHouse-powered anomaly detection and investigation system featuring:
-
-* Historical and near-real-time anomaly detection
-* Automated metric investigation
-* Dimensional drill-down and root-cause analysis
-* AI-assisted ClickHouse query generation
+ClickHouse-powered anomaly detection and investigation system with root-cause analysis, dimensional drill-down, and LLM-generated narratives
