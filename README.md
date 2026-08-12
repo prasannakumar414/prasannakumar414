@@ -1,7 +1,25 @@
-Hey all!
-I am a software engineer at Codecademy, I work primarily on backend systems.
-I am good at
-- Go
-- Microservices
-- Databases - Postgres, ClickHouse
-- Temporal
+# Hey, I’m Prasanna 👋
+
+**Backend Engineer @ Codecademy**
+
+I build scalable backend services, distributed systems, and real-time data pipelines.
+
+## Projects I have built
+
+### [ClickHouse Data Ingestor](https://github.com/clickathon-hope/ingestor)
+
+High-throughput ingestion service designed around:
+
+* Partitioned data processing
+* Fault-tolerant pipeline design
+* Concurrent batch ingestion
+* Scalable distributed architecture
+
+### [Clickathon Solution 2026](https://github.com/clickathon-hope/clickathon-solution-2026)
+
+ClickHouse-powered anomaly detection and investigation system featuring:
+
+* Historical and near-real-time anomaly detection
+* Automated metric investigation
+* Dimensional drill-down and root-cause analysis
+* AI-assisted ClickHouse query generation
